@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "numofp"
+version = "0.1.0"
+description = "Number of Prompts — like loc counts lines of code, numofp counts how many AI prompts built your codebase"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["ai", "prompts", "claude", "codex", "cursor", "metrics", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/AWLSEN/poc"
+Repository = "https://github.com/AWLSEN/poc"
+
+[project.scripts]
+numofp = "poc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
