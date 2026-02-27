@@ -1,0 +1,10 @@
+{"timestamp": "2025-01-15T10:00:00.000Z", "type": "session_meta", "payload": {"id": "session-codex-001", "cwd": "/Users/test/my-app", "originator": "codex_cli_rs", "cli_version": "0.87.0"}}
+{"timestamp": "2025-01-15T10:00:01.000Z", "type": "response_item", "payload": {"type": "message", "role": "developer", "content": [{"type": "input_text", "text": "<permissions>sandbox stuff</permissions>"}]}}
+{"timestamp": "2025-01-15T10:00:02.000Z", "type": "response_item", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "# AGENTS.md instructions\nsystem stuff"}]}}
+{"timestamp": "2025-01-15T10:00:03.000Z", "type": "response_item", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "build me a todo app"}]}}
+{"timestamp": "2025-01-15T10:00:04.000Z", "type": "response_item", "payload": {"type": "message", "role": "assistant", "content": [{"type": "output_text", "text": "I'll build a todo app."}]}}
+{"timestamp": "2025-01-15T10:00:05.000Z", "type": "turn_context", "payload": {}}
+{"timestamp": "2025-01-15T10:00:06.000Z", "type": "response_item", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "add dark mode"}]}}
+{"timestamp": "2025-01-15T10:00:07.000Z", "type": "response_item", "payload": {"type": "message", "role": "assistant", "content": [{"type": "output_text", "text": "Dark mode added."}]}}
+{"timestamp": "2025-01-15T10:00:08.000Z", "type": "response_item", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "add persistence"}]}}
+{"timestamp": "2025-01-15T10:00:09.000Z", "type": "response_item", "payload": {"type": "message", "role": "assistant", "content": [{"type": "output_text", "text": "Persistence added."}]}}

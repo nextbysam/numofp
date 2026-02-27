@@ -1,0 +1,6 @@
+{"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": "init the backend"}]}, "timestamp": "2025-01-03T10:00:00.000Z"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "Done."}]}, "timestamp": "2025-01-03T10:00:01.000Z"}
+{"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": "add REST endpoints"}]}, "timestamp": "2025-01-03T10:00:02.000Z"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "Done."}]}, "timestamp": "2025-01-03T10:00:03.000Z"}
+{"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": "add database models"}]}, "timestamp": "2025-01-03T10:00:04.000Z"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "Done."}]}, "timestamp": "2025-01-03T10:00:05.000Z"}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sessionId": "sess-001",
+      "fullPath": "/Users/sam/workspaces/programming/poc/tests/fixtures/claude/projects/-Users-test-my-app/sess-001.jsonl",
+      "firstPrompt": "create a hello world app",
+      "messageCount": 4,
+      "created": "2025-01-01T10:00:00.000Z",
+      "modified": "2025-01-01T10:00:05.000Z",
+      "gitBranch": "main",
+      "projectPath": "/Users/test/my-app"
+    },
+    {
+      "sessionId": "sess-002",
+      "fullPath": "/Users/sam/workspaces/programming/poc/tests/fixtures/claude/projects/-Users-test-my-app/sess-002.jsonl",
+      "firstPrompt": "fix the CSS bug",
+      "messageCount": 6,
+      "created": "2025-01-02T10:00:00.000Z",
+      "modified": "2025-01-02T10:00:06.000Z",
+      "gitBranch": "feature/tests",
+      "projectPath": "/Users/test/my-app"
+    }
+  ]
+}
